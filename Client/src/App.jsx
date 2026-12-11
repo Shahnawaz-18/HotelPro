@@ -5,7 +5,7 @@ import Navbar from "./components/common/Navbar";
 import Footer from "./components/common/Footer";
 import Home from "./components/common/Home";
 import Login from "./components/common/Login";
-import SignUp from "./components/common/SignUp";
+import SignUp from "./components/common/Signup";
 import ProtectedRoute from "./components/common/ProtectedRoute";
 
 // User Components
