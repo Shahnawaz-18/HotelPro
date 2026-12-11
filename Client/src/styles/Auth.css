@@ -1,0 +1,86 @@
+.auth-page {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px 20px;
+
+    background: linear-gradient(135deg,
+            #e3edf7,
+            #f8f9fa);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.signup-card {
+    max-width: 480px;
+}
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-icon {
+    font-size: 45px;
+    color: #17365d;
+    margin-bottom: 15px;
+}
+
+.auth-heading h2 {
+    font-size: 28px;
+    color: #17365d;
+    font-weight: bold;
+}
+
+.auth-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+.auth-alert {
+    margin-bottom: 15px;
+}
+
+.auth-submit.MuiButton-root {
+    background-color: #17365d;
+    padding: 12px;
+    margin-top: 22px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: none;
+}
+
+.auth-submit.MuiButton-root:hover {
+    background-color: #245b91;
+}
+
+.auth-bottom {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 14px;
+    color: #555;
+}
+
+.auth-bottom a {
+    color: #245b91;
+    font-weight: bold;
+}
+
+@media (max-width: 480px) {
+
+    .auth-card {
+        padding: 25px;
+    }
+
+    .auth-heading h2 {
+        font-size: 24px;
+    }
+}

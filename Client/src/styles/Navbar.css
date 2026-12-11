@@ -1,0 +1,75 @@
+.hotel-navbar {
+    background: linear-gradient(90deg,
+            #10243e,
+            #245b91);
+    padding: 15px 0;
+}
+
+.hotel-logo {
+    color: white !important;
+    font-size: 27px !important;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hotel-navbar .nav-link {
+    color: white !important;
+    font-size: 16px;
+    margin: 0 8px;
+}
+
+.hotel-navbar .nav-link:hover,
+.hotel-navbar .nav-link.active {
+    color: #ffcf70 !important;
+}
+
+.hotel-navbar .signup-link {
+    background-color: white;
+    color: #17365d !important;
+    border-radius: 5px;
+    padding: 8px 20px !important;
+}
+
+.navbar-greeting {
+    color: white;
+    font-weight: 600;
+    margin-right: 15px;
+}
+
+.logout-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.logout-btn:hover {
+    background-color: #bb2d3b;
+}
+
+@media (max-width: 991px) {
+
+    .hotel-navbar .nav-link {
+        margin: 5px 0;
+    }
+
+    .navbar-greeting {
+        margin: 10px 0;
+    }
+
+    .logout-btn {
+        margin: 10px 0 0;
+    }
+
+    .signup-link {
+        text-align: center;
+    }
+}

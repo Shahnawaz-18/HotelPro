@@ -1,0 +1,67 @@
+.admin-bookings-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-bookings-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.admin-bookings-heading h3 {
+    font-weight: bold;
+    color: #17365d;
+    margin: 0;
+}
+
+.admin-bookings-count {
+    color: #555;
+    font-weight: 600;
+}
+
+.admin-bookings-table {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.admin-bookings-table thead th {
+    background-color: #17365d;
+    color: white;
+    padding: 14px 12px;
+    white-space: nowrap;
+}
+
+.admin-bookings-table tbody td {
+    font-size: 14px;
+    padding: 14px 12px;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.admin-bookings-loading,
+.admin-bookings-empty {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.admin-bookings-empty h5 {
+    color: #17365d;
+    font-weight: bold;
+}
+
+.admin-bookings-empty p {
+    color: #777;
+}
+
+@media (max-width: 768px) {
+
+    .admin-bookings-card {
+        padding: 15px;
+    }
+}

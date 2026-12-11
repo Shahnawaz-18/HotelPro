@@ -1,0 +1,55 @@
+.booking-status-page {
+    min-height: 75vh;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.booking-status-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.booking-success-icon {
+    font-size: 75px;
+    color: #198754;
+    margin-bottom: 20px;
+}
+
+.booking-cancel-icon {
+    font-size: 75px;
+    color: #dc3545;
+    margin-bottom: 20px;
+}
+
+.booking-status-card h2 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #17365d;
+}
+
+.booking-status-card p {
+    color: #555;
+}
+
+.confirmation-details {
+    text-align: left;
+    padding: 15px 0;
+    overflow-wrap: anywhere;
+}
+
+.confirmation-details p {
+    margin-bottom: 14px;
+    font-size: 16px;
+}
+
+.confirmation-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}

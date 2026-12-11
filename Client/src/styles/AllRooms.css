@@ -1,0 +1,87 @@
+.admin-rooms-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-rooms-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.admin-rooms-heading h3 {
+    color: #17365d;
+    font-weight: bold;
+    margin: 0;
+}
+
+.admin-rooms-count {
+    font-weight: 600;
+    color: #555;
+}
+
+.admin-rooms-table {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.admin-rooms-table thead th {
+    background-color: #17365d;
+    color: white;
+    padding: 14px 12px;
+    white-space: nowrap;
+}
+
+.admin-rooms-table tbody td {
+    vertical-align: middle;
+    padding: 12px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.admin-room-photos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.admin-room-image {
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.admin-rooms-table .admin-room-description {
+    min-width: 220px;
+    max-width: 350px;
+    white-space: normal;
+    text-align: left;
+    line-height: 1.6;
+}
+
+.admin-rooms-loading,
+.admin-rooms-empty {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.admin-rooms-empty h5 {
+    color: #17365d;
+    font-weight: bold;
+}
+
+.admin-rooms-empty p {
+    color: #777;
+}
+
+@media (max-width: 768px) {
+
+    .admin-rooms-card {
+        padding: 15px;
+    }
+}

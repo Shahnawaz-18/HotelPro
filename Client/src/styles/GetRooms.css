@@ -1,0 +1,102 @@
+.getrooms-section {
+    padding: 50px 0;
+    background-color: #f5f7fa;
+}
+
+.room-search-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.room-search-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #17365d;
+}
+
+.room-search-form input,
+.room-search-form select {
+    min-height: 44px;
+}
+
+.search-room-btn,
+.user-book-btn {
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    background-color: #17365d;
+    color: white;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.search-room-btn:hover,
+.user-book-btn:hover {
+    background-color: #245b91;
+}
+
+.search-room-btn:disabled,
+.user-book-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.rooms-loading {
+    text-align: center;
+    padding: 60px;
+}
+
+.search-result-text {
+    color: #198754;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.user-room-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.user-room-image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.user-room-content {
+    padding: 22px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.user-room-content h3 {
+    color: #17365d;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.user-room-content p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.user-room-content h4 {
+    color: #198754;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.user-book-btn {
+    margin-top: auto;
+}

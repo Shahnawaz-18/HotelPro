@@ -1,0 +1,61 @@
+.hotel-carousel {
+    width: 100%;
+}
+
+.carousel-image {
+    display: block;
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    filter: brightness(55%);
+}
+
+.hotel-carousel .carousel-caption {
+    bottom: 25%;
+}
+
+.hotel-carousel .carousel-caption h1 {
+    color: white;
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.hotel-carousel .carousel-caption p {
+    color: white;
+    font-size: 20px;
+    margin: 20px 0 30px;
+}
+
+.carousel-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #e6b65c;
+    color: #10243e;
+    font-weight: bold;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.carousel-btn:hover {
+    background-color: #ffffff;
+    color: #10243e;
+}
+
+@media (max-width: 768px) {
+
+    .carousel-image {
+        height: 380px;
+    }
+
+    .hotel-carousel .carousel-caption {
+        bottom: 15%;
+    }
+
+    .hotel-carousel .carousel-caption h1 {
+        font-size: 28px;
+    }
+
+    .hotel-carousel .carousel-caption p {
+        font-size: 15px;
+    }
+}

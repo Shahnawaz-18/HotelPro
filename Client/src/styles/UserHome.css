@@ -1,0 +1,71 @@
+.user-home {
+    min-height: 80vh;
+    background-color: #f5f7fa;
+}
+
+.user-hero {
+    min-height: 420px;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)),
+        url("/images/hotel1.jpg") center/cover;
+
+    background-color: #17365d;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.user-hero-content {
+    color: white;
+}
+
+.user-hero-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    color: white;
+}
+
+.user-hero-content h2 {
+    font-size: 32px;
+    margin: 15px 0;
+    color: white;
+}
+
+.user-hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.quick-book-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #e6b65c;
+    color: #10243e;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.quick-book-btn:hover {
+    background-color: white;
+    color: #10243e;
+}
+
+@media (max-width: 768px) {
+
+    .user-hero {
+        min-height: 320px;
+    }
+
+    .user-hero-content h1 {
+        font-size: 30px;
+    }
+
+    .user-hero-content h2 {
+        font-size: 23px;
+    }
+}

@@ -1,0 +1,63 @@
+.payment-modal .modal-header {
+    background-color: #17365d;
+    color: white;
+}
+
+.payment-modal .modal-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: white;
+}
+
+.payment-modal .btn-close {
+    filter: invert(1);
+}
+
+.payment-modal .modal-body {
+    padding: 25px;
+}
+
+.payment-modal .form-label {
+    font-weight: 600;
+    color: #333;
+}
+
+.payment-modal .form-control {
+    min-height: 44px;
+}
+
+.payment-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.payment-amount {
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #e8f5e9;
+    border-radius: 6px;
+    color: #198754;
+    font-size: 21px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.confirm-payment-btn {
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 13px;
+    background-color: #198754;
+    color: white;
+    font-weight: bold;
+}
+
+.confirm-payment-btn:hover {
+    background-color: #146c43;
+}
+
+.confirm-payment-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

@@ -1,0 +1,67 @@
+.admin-users-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-users-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.admin-users-heading h3 {
+    color: #17365d;
+    font-weight: bold;
+    margin: 0;
+}
+
+.admin-users-count {
+    color: #555;
+    font-weight: 600;
+}
+
+.admin-users-table {
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.admin-users-table thead th {
+    background-color: #17365d;
+    color: white;
+    padding: 14px 12px;
+    white-space: nowrap;
+}
+
+.admin-users-table tbody td {
+    vertical-align: middle;
+    font-size: 14px;
+    padding: 14px 12px;
+    white-space: nowrap;
+}
+
+.admin-users-loading,
+.admin-users-empty {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.admin-users-empty h5 {
+    color: #17365d;
+    font-weight: bold;
+}
+
+.admin-users-empty p {
+    color: #777;
+}
+
+@media (max-width: 768px) {
+
+    .admin-users-card {
+        padding: 15px;
+    }
+}

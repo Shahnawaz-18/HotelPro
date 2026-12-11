@@ -1,0 +1,46 @@
+.hotel-footer {
+    background-color: #10243e;
+    color: white;
+    padding: 40px 0 15px;
+}
+
+.hotel-footer h3 {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hotel-footer h5 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hotel-footer p {
+    color: #d1d5db;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: white;
+}
+
+.footer-links a:hover {
+    color: #e6b65c;
+}
+
+.hotel-footer hr {
+    border-color: #ffffff;
+    margin-top: 25px;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 0;
+}

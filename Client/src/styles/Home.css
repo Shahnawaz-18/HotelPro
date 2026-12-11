@@ -1,0 +1,60 @@
+.rooms-section {
+    padding: 60px 0;
+    background-color: #f5f7fa;
+}
+
+.room-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+}
+
+.room-image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.room-content {
+    padding: 22px;
+}
+
+.room-content h3 {
+    font-size: 24px;
+    color: #17365d;
+    font-weight: bold;
+}
+
+.room-content p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.6;
+}
+
+.room-content h4 {
+    color: #198754;
+    font-size: 21px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.room-book-btn {
+    display: block;
+    text-align: center;
+    background-color: #17365d;
+    color: white;
+    padding: 11px;
+    border-radius: 5px;
+}
+
+.room-book-btn:hover {
+    background-color: #245b91;
+    color: white;
+}

@@ -1,0 +1,38 @@
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  width: 100%;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: bold;
+  color: #17365d;
+  margin-bottom: 30px;
+}
+
+.loading-container {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dashboard-placeholder {
+  min-height: 65vh;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+
+  .page-title {
+    font-size: 25px;
+  }
+}

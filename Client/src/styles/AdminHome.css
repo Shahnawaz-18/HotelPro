@@ -1,0 +1,94 @@
+.admin-home {
+    min-height: 85vh;
+    background-color: #f5f7fa;
+}
+
+.admin-banner {
+    background: linear-gradient(120deg,
+            #10243e,
+            #245b91);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.admin-banner h1 {
+    font-size: 38px;
+    font-weight: bold;
+    color: white;
+}
+
+.admin-banner h2 {
+    font-size: 28px;
+    color: white;
+    margin-top: 10px;
+}
+
+.admin-banner p {
+    font-size: 16px;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.admin-container {
+    padding: 30px;
+}
+
+.admin-tabs {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    gap: 10px;
+}
+
+.admin-tabs .nav-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px;
+    color: #17365d;
+    background-color: #eef2f7;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.admin-tabs .nav-link.active {
+    background-color: #17365d !important;
+    color: white !important;
+}
+
+.admin-tabs .nav-link:hover {
+    background-color: #245b91;
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+    .admin-container {
+        padding: 15px;
+    }
+
+    .admin-banner h1 {
+        font-size: 28px;
+    }
+
+    .admin-banner h2 {
+        font-size: 22px;
+    }
+
+    .admin-tabs {
+        flex-wrap: wrap;
+    }
+
+    .admin-tabs .nav-item {
+        flex: 1 1 45%;
+    }
+
+    .admin-tabs .nav-link {
+        font-size: 13px;
+    }
+}
