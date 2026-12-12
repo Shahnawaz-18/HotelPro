@@ -3,7 +3,7 @@ import { Container, Row, Col } from "react-bootstrap";
 
 import "../../styles/About.css";
 
-import hotel1 from "../../images/hotel1.jpg";
+import hotel1 from "/images/hotel1.jpg";
 
 function About() {
 

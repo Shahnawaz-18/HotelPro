@@ -5,9 +5,9 @@ import { Link } from "react-router-dom";
 
 import "../../styles/Carousel.css";
 
-import hotel2 from "../../images/hotel2.jpg";
-import hotel3 from "../../images/hotel3.jpg";
-import hotel4 from "../../images/hotel4.jpg";
+import hotel2 from "/images/hotel2.jpg";
+import hotel3 from "/images/hotel3.jpg";
+import hotel4 from "/images/hotel4.jpg";
 
 function Carousel() {
 
